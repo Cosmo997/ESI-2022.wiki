@@ -1,6 +1,6 @@
 # **Home**
 
-> * [Overview]()
+> * [Project Specification]()
 
 ## Project Structure
 > * [Application Architecture]()
