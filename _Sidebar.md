@@ -22,11 +22,13 @@
 
 ## Customer
 > * [New Customer]()
+> * [Delete Customer]()
 
 ## Supplier
 > * [New Supplier]()
 
 ## Collaboration
 > * [New Collaborator]()
-> * [New Collaborator]()
+> * [Update Collaborator]()
+> * [Delete Collaborator]()
 
