@@ -4,6 +4,10 @@
 
 ## Project Structure
 > * [Application Architecture]()
+> * [External-Task-Client-js]()
+> * [OpenAPI]()
+> * [json-db]()
+> * [axios]()
 
 ## Camunda Modeler
 > * [BPMN Models]()
@@ -13,6 +17,8 @@
 
 ## Employee
 > * [New Employee]()
+> * [Transfer Employee]()
+> * [Delete Employee]()
 
 ## Customer
 > * [New Customer]()
@@ -21,5 +27,6 @@
 > * [New Supplier]()
 
 ## Collaboration
+> * [New Collaborator]()
 > * [New Collaborator]()
 
