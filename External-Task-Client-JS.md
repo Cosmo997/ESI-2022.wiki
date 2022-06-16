@@ -1,1 +1,1 @@
-External-Task-Client-JS
+Inside the project we used External-Task-Client-JS package to implement the BPMN Service Task in NodeJS
