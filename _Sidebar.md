@@ -1,7 +1,7 @@
 # **Home**
 
-> * [Home]()
-> * [Project Specification]()
+> * [Home](https://github.com/Cosmo997/ESI-2022/wiki)
+> * [Project Specification](https://github.com/Cosmo997/ESI-2022/wiki/ProjectSpecification)
 
 ## Project Structure
 > * [Application Architecture]()
