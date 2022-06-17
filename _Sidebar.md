@@ -7,8 +7,9 @@
 > * [Application Architecture]()
 > * [External-Task-Client-js]()
 > * [OpenAPI]()
-> * [json-db]()
-> * [axios]()
+> * [Json-db]()
+> * [Axios]()
+> * [Improvements]()
 
 ## CAMUNDA PLATFORM 7
 > * [Camunda Platform API]()
@@ -36,3 +37,4 @@
 
 ## Supplier
 > * [New Supplier]()
+
