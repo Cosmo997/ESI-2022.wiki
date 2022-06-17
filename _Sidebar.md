@@ -3,23 +3,32 @@
 > * [Home](https://github.com/Cosmo997/ESI-2022/wiki)
 > * [Project Specification](https://github.com/Cosmo997/ESI-2022/wiki/Project-Specification)
 
-## Project Structure
+### Project Structure
 > * [Application Architecture]()
+> * [Improvements]()
+### Development Tools
 > * [External-Task-Client-js]()
 > * [OpenAPI]()
 > * [Json-db]()
 > * [Axios]()
-> * [Improvements]()
 
-## CAMUNDA PLATFORM 7
+
+### Camunda Platform 7
 > * [Camunda Platform API]()
 > * [BPMN Models]()
 > * [HTML Form]()
 > * [Camunda Form]()
 
+# Project Implementation
+
 ## Shared Processes
 > * [Help Desk Worker]()
 > * [Deactivate Account]()
+
+## Collaboration
+> * [New Collaborator]()
+> * [Update Collaborator]()
+> * [Delete Collaborator]()
 
 ## Employee
 > * [New Employee]()
@@ -29,11 +38,6 @@
 ## Customer
 > * [New Customer]()
 > * [Delete Customer]()
-
-## Collaboration
-> * [New Collaborator]()
-> * [Update Collaborator]()
-> * [Delete Collaborator]()
 
 ## Supplier
 > * [New Supplier]()
