@@ -1,1 +1,1 @@
--
+The implementation of New Collaboration Diagram is based on 3 different pool 
