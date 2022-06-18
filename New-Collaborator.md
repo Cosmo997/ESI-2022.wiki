@@ -20,14 +20,16 @@ The first process to start is the Mgrs dept one, where the information of the ne
 The help desk system notifies the IT dept about the ticket creation and make the process start, where a sub-process and a call activity are executed within it.\
 Finally the profiles in all relevant application are created and the user and the Dept Mgrs are notified through the help desk.
 
--Partecipanti
--purpose
 -Structures
 -Sub process and call Activity
--Impruvements
 
 
 
--
 
+## <ins> Improvement </ins>
 
+![Screenshot 2022-06-18 at 11 58 46](https://user-images.githubusercontent.com/50413337/174432753-fe2890d0-0785-4edc-8ffb-dde1229c15fc.png)
+
+The idea behind this improvement is based on the fact that most of the user tasks performed are easily replaceable by service tasks.\
+The initial user of the Mgrs dept will only have to open the ticket with the necessary information and indicate a collaboration role defined by the IT department, which then allows the second process to identify which profiles to give access to the new collaborator.\
+In this way, 5 user tasks are not used but only service tasks, reducing the workload for the IT department, saving time and obviously money.
