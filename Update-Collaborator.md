@@ -9,6 +9,6 @@
 
 
 Like other improvement the idea is based on exclude the IT department from this process, all the work that they had to do, is replaced by this  4 service task that can be done inside the same script.
-At the beginning the External collaborator or the Dept Mgrs open a ticket that ask for an update with the needed information inside the ticket, then if it's a date extension the service task update the deactivation db, or if it's a "reactivation" they will update the account in the User Management System and add the account in the [deactivation DB]().
+At the beginning the External collaborator or the Dept Mgrs open a ticket that ask for an update with the needed information inside the ticket, then if it's a date extension the service task update the deactivation db, or if it's a "reactivation" they will update the account in the User Management System and add the account in the [deactivation DB](https://github.com/Cosmo997/ESI-2022/wiki/Improvements#deactivation-db).
 
  
