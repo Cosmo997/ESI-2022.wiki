@@ -5,7 +5,7 @@
 
 ### Project Structure
 > * [Application Architecture](https://github.com/Cosmo997/ESI-2022/wiki/Application-Architecture)
-> * [Improvements]()
+> * [Improvements](https://github.com/Cosmo997/ESI-2022/wiki/Improvements)
 
 ### Development Tools
 > * [External-Task-Client-js](https://github.com/Cosmo997/ESI-2022/wiki/External-Task-Client-JS)
