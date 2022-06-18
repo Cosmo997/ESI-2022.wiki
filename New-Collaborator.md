@@ -1,1 +1,25 @@
+
+## <ins> New External Collaborators Purpose</ins>
+
+**Dept Mgrs.**
+
+> 1. Opens a ticket on the IT's Help Desk system asking for the creation of the new Collaborator, providing minimal information about the new entry.
+
+**IT Dept.**
+
+> 1. Creates a new user in the User Management system, giving an "Account end" date, based on the estimated completion date given by the Dept Mgrs.
+> 2. Based on the collaborator role (as communicated by the Dept Mgrs), IT creates profiles in all the relevant applications.
+> 3.Notifies credentials to the new collaborator - Closes the Help Desk ticket
+
 <img width="1069" alt="Screenshot 2022-06-18 at 11 24 17" src="https://user-images.githubusercontent.com/45004856/174431506-abbe744b-103a-416b-ba48-5f0ae6ee594a.png">
+
+
+
+-Partecipanti
+-purpose
+-Structures
+-Sub process and call Activity
+-Impruvements
+-
+
+
