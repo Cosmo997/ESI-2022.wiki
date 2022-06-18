@@ -13,3 +13,38 @@ Axios is a [promise-based](https://javascript.info/promise-basics) HTTP Client f
 * Cancel requests
 * Automatic transforms for JSON data
 * Client side support for protecting against [XSRF](http://en.wikipedia.org/wiki/Cross-site_request_forgery)
+
+Inizialmente abbiamo usato Axios puro per effettuare chiamate http al fine di far partire i processi, cancellare processi attivi, mandare messaggi da un pool all'altro.. .
+In seguito, grazie ad OpenAPI, abbiamo integrato una singola istanza di Axios all'interno delle nostre API generate da OpenAPI, e riutilizzata attraverso l'interfaccia in ogni punto dell'applicazione.
+
+**Es: Delete ProcesssKey with Axios call**
+
+```typescript
+    public async deleteProcess(processKey: string) {
+      const res = await axios.delete(
+        `http://localhost:8080/engine-rest/process-instance/${processKey}`
+      );
+    }
+```
+
+**Es: Using OpenAPI Interface**
+
+```typescript
+
+processDefinitionApi = new ProcessDefinitionApi(
+    this.apiConfig,
+    this.baseUrl,
+    this.axiosInstance
+);
+
+var processInstanceDto: StartProcessInstanceDto = {
+    businessKey: uuidv4(),
+    variables: processVariables,
+};
+    
+const { data } = await this.processDefinitionApi.startProcessInstanceByKey(
+    processKey,
+    processInstanceDto
+);
+
+```
