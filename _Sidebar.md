@@ -32,7 +32,7 @@
 > * [Update Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/Update-Collaborator)
 
 ### Employee
-> * [New Employee]()
+> * [New Employee](https://github.com/Cosmo997/ESI-2022/wiki/New-Employee)
 > * [Transfer Employee]()
 > * [Delete Employee]()
 
