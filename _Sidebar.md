@@ -28,9 +28,8 @@
 > * [Deactivate Account]()
 
 ## Collaboration
-> * [New Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/New-Collaborator)
+> * [New Collaborator - Delete Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/New-Collaborator)
 > * [Update Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/Update-Collaborator)
-> * [Delete Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/Delete-Collaborator)
 
 ## Employee
 > * [New Employee]()
