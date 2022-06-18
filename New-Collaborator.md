@@ -15,11 +15,19 @@
 
 
 
+In this diagram we used two black boxes to represent the help desk system and the new collaborator while we have represented the IT dept and the Mgrs dept across two pools.\
+The first process to start is the Mgrs dept one, where the information of the new collaborator is saved in a papermade register and then a ticket is opened within the help desk system.\
+The help desk system notifies the IT dept about the ticket creation and make the process start, where a sub-process and a call activity are executed within it.\
+Finally the profiles in all relevant application are created and the user and the Dept Mgrs are notified through the help desk.
+
 -Partecipanti
 -purpose
 -Structures
 -Sub process and call Activity
 -Impruvements
+
+
+
 -
 
 
