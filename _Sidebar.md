@@ -23,23 +23,23 @@
 
 # Project Implementation
 
-## Shared Processes
+### Shared Processes
 > * [Help Desk Worker]()
 > * [Deactivate Account]()
 
-## Collaboration
+### Collaboration
 > * [New Collaborator - Delete Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/New-Collaborator)
 > * [Update Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/Update-Collaborator)
 
-## Employee
+### Employee
 > * [New Employee]()
 > * [Transfer Employee]()
 > * [Delete Employee]()
 
-## Customer
+### Customer
 > * [New Customer]()
 > * [Delete Customer]()
 
-## Supplier
+### Supplier
 > * [New Supplier]()
 
