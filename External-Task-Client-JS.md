@@ -6,7 +6,7 @@ External Tasks are service tasks whose execution differs particularly from the e
 **camunda-external-task-client.js** allows you to create easily such client in NodeJS.
 
 Inside the project we used External-Task-Client-JS package to implement the behaviour of the BPMN Service Task in NodeJS and Typescript.
-Grazie a questo pacchetto, é stato possibile effettuare delle sottoscrizioni a determinati TOPIC differenti per ogni Service Task, (come nei classici pattern PUB/SUB) ed intercettare il contenuto della task (variables, processKey..) che viene processata, delegando il comportamento a del codice Typescript.
+Thanks to this package, it was possible to subscribe to certain different TOPICs for each Service Task (as in the classic PUB/SUB pattern) and intercept the content of the task (variables, processKeys...) being processed, delegating the behaviour to some Typescript code.
 
 ## Usage
 
