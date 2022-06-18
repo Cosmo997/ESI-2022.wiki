@@ -20,11 +20,37 @@ The first process to start is the Mgrs dept one, where the information of the ne
 The help desk system notifies the IT dept about the ticket creation and make the process start, where a sub-process and a call activity are executed within it.\
 Finally the profiles in all relevant application are created and the user and the Dept Mgrs are notified through the help desk.
 
--Structures
--Sub process and call Activity
+## <ins> User Creation Process</ins>
 
+The Creation of Users is provided by the **IT Department** in Loccioni.
+Once data comes from the Help Desk System to IT Department, User Data is **processed** in order to accomplish these features:
 
+- Create an user and save it in a User Management System (Database).
+- Create user profiles in all relevant applications.
+- Notify credentials to the user.
+- Provide to calculate a deadline (end date) for the user.
+- Provide to deactive user once the deadline is reached.
 
+The user creation in the database is made by a **subprocess** in the model who contains either a **User Task** and a **Service Task**.
+
+The first task is completed by a User in IT Department who supplies Username and Password for the External Collaborator.
+
+The second task is implemented as External Task and is responsible to calculate the End Date of the Collaboration based on Creation Date.
+
+A _parallel gateway_ is placed right next the subprocess, and the following task is executed in parallel:
+
+- Creation of the collaborator profiles in all relevant applications, made by the User in IT Department. Then Credentials for the applications are notified to the Collaborator and finally is requested the closing of the Ticket in Help Desk.
+- Start the process responsible to [Deactivate Account](LINK) when deadline is reached.
+
+The exchange of data between participants and processes is implemented in Camunda via [Message Correlation](LINK).
+
+## <ins> Structures</ins>
+
+Different structures are used in this model to accomplish the purpose of this model.
+
+Firstly, data object are defined, implemented and exchanged between process: [Ticket](LINK), that contains all informations about Ticket and [User](LINK), who includes all data about the User, necessary for the purpose of the process, to be also stored in the Database.
+
+In order to store data permanently, a simple Database is defined and implemented via the DBMS [JsonDB](LINK). All Tickets and Users are stored in a database in form of json file, so that an history of executions is always available and a mechanism of activate, extends and deactivate users is permitted.
 
 ## <ins> Improvement </ins>
 
