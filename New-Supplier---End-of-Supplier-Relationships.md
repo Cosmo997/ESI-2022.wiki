@@ -1,0 +1,25 @@
+## <ins> New supplier creation </ins>
+
+**Dept. Mgrs (Usually Purchase Dept. Mgr)**
+
+> 1. Creates the supplier on the ERP System
+> 2. Opens a ticket on the IT's Help Desk system asking to enable the created supplier to access the relevant applications.
+> 3. Notify credentials to the supplier once the user has been created.
+
+**IT Dept.**
+
+> 1. Creates an entry in the Intranet Application (not the Active Directory!), usually for the supplier company, and not for the single person.
+> 2. Assigns relevant roles to the account
+> 3. Closes the Ticket.
+> 4. Notify credentials to the Dept. Mgr.
+
+## <ins> End of supplier relationships </ins>
+
+_This flow is actually not implemented in the enterprise. Simply the supplier will not have any new orders in the Supplier Self Service System._
+
+![Screenshot 2022-06-19 at 11 18 45](https://user-images.githubusercontent.com/50413337/174474141-419a67dc-0a55-414e-9c9f-97f453f0fb32.png)
+
+## Improvements
+
+![Screenshot 2022-06-19 at 11 19 38](https://user-images.githubusercontent.com/50413337/174474173-af40c6b5-4974-4df0-bef5-f18512e73638.png)
+
