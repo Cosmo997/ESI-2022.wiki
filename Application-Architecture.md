@@ -18,7 +18,7 @@ Design application architecture means also following principles of **maintenabil
 
 Management of Client Subscriptions is delegated to a specific class who is responsible to configure, start and stop subscriptions to topics of the model.
 Each Client of [External Task Client JS](LINK) refers to _one and only one_ topic of the model, so that management of external implementation of tasks is **individually** and each topic is associated with one **Client Object**
-![SubManagerClass](SubManager_vscode.png)
+![SubManager](https://user-images.githubusercontent.com/72809849/174499314-f1887742-4572-4ec8-aab5-9336f37ea808.png)
 
 ##### Main idea of SubManager:
 
@@ -36,22 +36,21 @@ In order to execute a function that contains implementation of a External Task, 
 ---
 
 ### External Task Interface
-
-![SubManagerClass](IExternalTask_vscode.png)
-
+![IExternalTask](https://user-images.githubusercontent.com/72809849/174499297-0aa3b2c8-2e13-408a-a782-56f05f013ef8.png)
 IExternalTask Interface define a **contract** to be respected by classes who want to define an implementation of an external task.
 
 The Interface provides a definition of only one method, which takes two parameters of respectively types '_Task_' and '_TaskService_', used to **operate** and **communicate** with _Camunda Platform_. Return type is a Promise because the method is designed to be **executed asynchronously**.
 
 Example of **Implementation**:
-![Variables Exchange: GET](DeactiveAccountExternalTask_vscode.png)
+![DeactiveAccountExternalTask](https://user-images.githubusercontent.com/72809849/174499360-3ac2369f-f202-4c62-9819-4873947203e6.png)
+
 
 ### Variables Exchange between application and Camunda Platform
 
 Exchange of variables in the application is made by the use of an object of type '_Task_', defined in [External Task Client JS](LINK) library, which through API _obtains_, _set_ and _create_ **execution variables** in the process.
 
 Example of **Variable Get**:
-![IExternalTask Implementation](VariableGet_vscode.png)
+![Variables Exchange: GET](https://user-images.githubusercontent.com/72809849/174499333-f6b24c80-3527-4fbc-90af-cfaf876f0c4d.png)
 
 New variables to be added in the process needs to be passed once a task is **completed**.
 
