@@ -19,32 +19,10 @@ Later, thanks to OpenAPI, we integrated a single instance of Axios within our AP
 
 **Es: Delete ProcesssKey with Axios call**
 
-```typescript
-    public async deleteProcess(processKey: string) {
-      const res = await axios.delete(
-        `http://localhost:8080/engine-rest/process-instance/${processKey}`
-      );
-    }
-```
+![delete](https://user-images.githubusercontent.com/45004856/174503604-24214ff1-3054-42a1-8147-fdced5c11f18.png)
 
 **Es: Using OpenAPI Interface**
 
-```typescript
+![delete_api](https://user-images.githubusercontent.com/45004856/174503600-cf6161e4-9ea5-4206-a35f-164ff55d545e.png)
 
-processDefinitionApi = new ProcessDefinitionApi(
-    this.apiConfig,
-    this.baseUrl,
-    this.axiosInstance
-);
 
-var processInstanceDto: StartProcessInstanceDto = {
-    businessKey: uuidv4(),
-    variables: processVariables,
-};
-    
-const { data } = await this.processDefinitionApi.startProcessInstanceByKey(
-    processKey,
-    processInstanceDto
-);
-
-```
