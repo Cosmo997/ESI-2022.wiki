@@ -40,5 +40,5 @@
 > * [New Customer - Delete Customer](https://github.com/Cosmo997/ESI-2022/wiki/New-Customer---Delete-Customer)
 
 ### Supplier
-> * [New Supplier](https://github.com/Cosmo997/ESI-2022/wiki/New-Supplier)
+> * [New Supplier - End Supplier Relationships](https://github.com/Cosmo997/ESI-2022/wiki/New-Supplier---End-of-Supplier-Relationships)
 
