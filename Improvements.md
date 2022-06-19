@@ -2,7 +2,7 @@
 
 At the beginning we search for the ripetitive task and processes and the resault was:
 
-- Most of the task in the IT dept are can be done easly from service task
+- Most of the task in the IT dept can be done easly from service task
 - Some messages can be sended from service task without user intervention
 - Some confermation message are useless beacause the data that they transport can be passed throw the Help Desk.
 
