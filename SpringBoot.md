@@ -12,7 +12,7 @@ Java Spring Framework (Spring Framework) is a popular, open source, enterprise-l
     * Reduces the development time
 
 # Installing
-----
+```java
 	import org.springframework.boot.*;
 	import org.springframework.boot.autoconfigure.*;
 	import org.springframework.web.bind.annotation.*;
@@ -31,7 +31,7 @@ Java Spring Framework (Spring Framework) is a popular, open source, enterprise-l
 		}
 
 	}
-----
+```
 
 # Building from Source
 You don't need to build from source to use Spring Boot (binaries in https://repo.spring.io[repo.spring.io]), but if you want to try out the latest and greatest, Spring Boot can be built and published to your local Maven cache using the https://docs.gradle.org/current/userguide/gradle_wrapper.html[Gradle wrapper].
@@ -48,13 +48,3 @@ If you want to build everything, use the `build` task:
 ```shell
 $ ./gradlew build
 ```
-
-# JWT Authentication
-
-JSON Web Token (JWT) is an open standard (RFC 7519) that defines a compact and self-contained way for securely transmitting information between parties as a JSON object. This information can be verified and trusted because it is digitally signed. JWTs can be signed using a secret (with the HMAC algorithm) or a public/private key pair using RSA or ECDSA.
-
-Although JWTs can be encrypted to also provide secrecy between parties, we will focus on signed tokens. Signed tokens can verify the integrity of the claims contained within it, while encrypted tokens hide those claims from other parties. When tokens are signed using public/private key pairs, the signature also certifies that only the party holding the private key is the one that signed it.
-
-# Refresh Token
-
-A refresh token is a credential artifact that lets a client application get new access tokens without having to ask the user to log in again.
