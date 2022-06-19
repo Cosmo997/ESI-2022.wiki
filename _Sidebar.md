@@ -37,8 +37,7 @@
 > * [Delete Employee](https://github.com/Cosmo997/ESI-2022/wiki/Delete-Employee)
 
 ### Customer
-> * [New Customer](https://github.com/Cosmo997/ESI-2022/wiki/New-Customer)
-> * [Delete Customer](https://github.com/Cosmo997/ESI-2022/wiki/Delete-Customer)
+> * [New Customer - Delete Customer](https://github.com/Cosmo997/ESI-2022/wiki/New-Customer---Delete-Customer)
 
 ### Supplier
 > * [New Supplier](https://github.com/Cosmo997/ESI-2022/wiki/New-Supplier)
