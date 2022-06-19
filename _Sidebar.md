@@ -24,8 +24,8 @@
 # Project Implementation
 
 ### Shared Processes
-> * [Help Desk Worker]()
-> * [Deactivate Account]()
+> * [Help Desk System](https://github.com/Cosmo997/ESI-2022/wiki/Help-Desk-System)
+> * [Deactivate Account](https://github.com/Cosmo997/ESI-2022/wiki/Deactivate-Account)
 
 ### Collaboration
 > * [New Collaborator - Delete Collaborator](https://github.com/Cosmo997/ESI-2022/wiki/New-Collaborator)
