@@ -1,3 +1,19 @@
+## <ins> New Employee Purpose</ins>
+
+**HR Dept**
+
+> 1. Collects all the necessary personal data from the new employee.
+> 2. Generates (from a good old papermade Employee registry) the Employee ID (aka "Matricola").
+> 3. Creates a new entry in the HR System.
+> 4. Sends an Email to the IT department containing all the needed information.
+
+**IT Dept**
+
+> 1. Creates a new user in the User Management system.
+> 2. Based on the initial Department the employee is assigned to, IT creates profiles in all the relevant applications.
+> 3. Notifies credentials to the new employee
+
+
 ![Screenshot 2022-06-18 at 17 09 21](https://user-images.githubusercontent.com/50413337/174444629-d715a436-e9bb-430d-8ba5-303ae3388942.png)
 
 ## Improvements
