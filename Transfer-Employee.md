@@ -7,16 +7,6 @@
 **IT Dept**
 
 > 1. Based on the new Department generates profiles in the relevant applications - Notifies the new assignments to the employee and to the HR Dept
-End of employment relationship
-
-**HR Dept**
-
-> 1. Records the resignment in the HR system
-> 2. Sends an email to IT and Administration Dept. communicating the date an employment relationship will end.
-
-**IT Dept**
-
-> 1. Deactivates the user in each of the systems involved.
 
 ![Screenshot 2022-06-19 at 10 55 39](https://user-images.githubusercontent.com/50413337/174473350-ae7726dc-a048-414b-ba02-9807807747a9.png)
 
