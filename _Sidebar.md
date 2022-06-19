@@ -33,13 +33,13 @@
 
 ### Employee
 > * [New Employee](https://github.com/Cosmo997/ESI-2022/wiki/New-Employee)
-> * [Transfer Employee]()
-> * [Delete Employee]()
+> * [Transfer Employee](https://github.com/Cosmo997/ESI-2022/wiki/Transfer-Employee)
+> * [Delete Employee](https://github.com/Cosmo997/ESI-2022/wiki/Delete-Employee)
 
 ### Customer
-> * [New Customer]()
-> * [Delete Customer]()
+> * [New Customer](https://github.com/Cosmo997/ESI-2022/wiki/New-Customer)
+> * [Delete Customer](https://github.com/Cosmo997/ESI-2022/wiki/Delete-Customer)
 
 ### Supplier
-> * [New Supplier]()
+> * [New Supplier](https://github.com/Cosmo997/ESI-2022/wiki/New-Supplier)
 
