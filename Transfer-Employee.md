@@ -10,6 +10,12 @@
 
 ![Screenshot 2022-06-19 at 10 55 39](https://user-images.githubusercontent.com/50413337/174473350-ae7726dc-a048-414b-ba02-9807807747a9.png)
 
+In this diagram we used two black boxes to represent the help desk system and the employee who need to be transferred, while we have represented the IT dept and the HR dept across two pools.
+The first process to start is the HR Dept where the new position is recordered on the HR System and then a ticket is opened with the relevant information inside.
+Now the help desk notify the IT Debt that an Employee need to be transferred and await to a close ticket message.
+The IT Dept now can create the profiles in all relevant application needed and then close the ticket, notify the new assignments to the employee and notify the new assignments to the HR, that is awaiting for two different message, the closing ticket and the new assignments message. When the HR Dept receive both, the transfer process is completed 
+The exchange of data between participants and processes is implemented in Camunda via [Message Correlation](https://github.com/Cosmo997/ESI-2022/wiki/LINK).
+
 ## Worker
 
 ![transferEmployee](https://user-images.githubusercontent.com/50413337/174570046-b89e3a55-a52d-406b-a913-bd0c0cf5ac7e.png)
