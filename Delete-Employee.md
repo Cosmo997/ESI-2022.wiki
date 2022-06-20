@@ -16,9 +16,9 @@
 ## Description
 
 This diagram is made by three different pools identified as: 
-1. Administration Dept
-2. HR Dept
-3. IT Dept
+1. **Administration Dept**
+2. **HR Dept**
+3. **IT Dept**
 
 The main process starts from the HR Dept when an Employee reach the date of relationship, now the HR records the resignment in the HR system with the User Task and then notify the IT Dept that the end_date is reached, by adding in the process variables the _employee_id_ that must be deactivate.
 When the IT Dept receive the message, the UserTask **Deactivate User in each System** starts and the Employee status _isActive_ change from _true_ to _false_
