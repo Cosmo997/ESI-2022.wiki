@@ -4,7 +4,8 @@ Application Architecture
   1.1 Main
   1.2 External Tasks Implementation
 
-![Project Architecture](https://user-images.githubusercontent.com/50413337/174561383-0092302a-0b1a-4e71-a618-08a1cda45a43.jpg)
+![Project Architecture](https://user-images.githubusercontent.com/50413337/174571388-9eda411e-a4c3-483b-ab42-212c6df38793.jpg)
+
 
 ## Integration of External Task Client Library
 
