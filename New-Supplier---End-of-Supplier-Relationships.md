@@ -23,3 +23,4 @@ _This flow is actually not implemented in the enterprise. Simply the supplier wi
 
 ![Screenshot 2022-06-19 at 11 19 38](https://user-images.githubusercontent.com/50413337/174474173-af40c6b5-4974-4df0-bef5-f18512e73638.png)
 
+In this improvement we changed all the user tasks in the IT dept with service tasks, reducing the time that the department have to spent doing this activity. We also removed an useless message from the IT to the administration dept since the Help Desk System notifies the ticket owner when the ticket is closed.
