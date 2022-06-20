@@ -1,5 +1,4 @@
-
-## <ins> New External Collaborators Purpose</ins>
+## Specification
 
 **Dept Mgrs.**
 
