@@ -23,3 +23,4 @@ _This flow is actually not implemented in the company. Simply the customer repre
 
 ![Screenshot 2022-06-19 at 11 10 07](https://user-images.githubusercontent.com/50413337/174473874-c2e63d0d-9a72-4038-a16e-5c6c6d08b2c4.png)
 
+In this improvement, like others, we changed all the user tasks inside the IT Dept in service tasks and we also deleted a message from the IT dept since when a ticket is closed , the ticket owner receive a confirmation from the help desk system.
