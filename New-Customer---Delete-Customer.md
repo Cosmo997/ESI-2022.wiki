@@ -20,6 +20,10 @@ _This flow is actually not implemented in the company. Simply the customer repre
 ![Screenshot 2022-06-19 at 11 08 44](https://user-images.githubusercontent.com/50413337/174473825-3e9785f6-b522-48cf-bc24-84d186bad7ad.png)
 
 ## Description
+In this diagram we use 3 black boxes to represent the Help Desk System, the Customer Representative and the Company, and two pool representing the IT Dept and the Dept Mgrs.
+The first process starting is the Dept Mgrs one, where a user collect the customer information and open a ticket with them.
+Then the IT Dept is activated with the message received from the Help Desk System and create the account for the customer and give him the access to the relevant application. A service task calculate the end date for the account and a call activity is called, starting the countdown for the account validity.
+Then the ticket is closed and the Dept Mgrs receive the confirmation of the ticket and the credential for the new customer.
 
 
 ## Worker
