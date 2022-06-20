@@ -16,6 +16,8 @@ For this reason, we decided to implement and load a single model called _HelpDes
 
 ![model](https://user-images.githubusercontent.com/50413337/174474373-ee91bff2-79e2-4083-913f-487813daf58a.png)
 
+3. ## Description
+
 The process of the HelpDeskSystem was realised by including a **Messsage Start Event** as a start event, which can be called by the processes that need it.
 Internally, the process performs a number of operations including:
 
