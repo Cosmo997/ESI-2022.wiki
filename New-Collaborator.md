@@ -52,6 +52,10 @@ Firstly, data object are defined, implemented and exchanged between process: [Ti
 
 In order to store data permanently, a simple Database is defined and implemented via the DBMS [JsonDB](LINK). All Tickets and Users are stored in a database in form of json file, so that an history of executions is always available and a mechanism of activate, extends and deactivate users is permitted.
 
+## <ins> Worker </ins>
+
+![newCollaborator](https://user-images.githubusercontent.com/50413337/174569282-10ae7a83-3b94-4305-ae3f-0108f3069ff2.png)
+
 ## <ins> Improvement </ins>
 
 ![Screenshot 2022-06-18 at 11 58 46](https://user-images.githubusercontent.com/50413337/174432753-fe2890d0-0785-4edc-8ffb-dde1229c15fc.png)
@@ -59,3 +63,5 @@ In order to store data permanently, a simple Database is defined and implemented
 The idea behind this improvement is based on the fact that most of the user tasks performed are easily replaceable by service tasks.\
 The initial user of the Mgrs dept will only have to open the ticket with the necessary information and indicate a collaboration role defined by the IT department, which then allows the second process to identify which profiles to give access to the new collaborator.\
 In this way, 5 user tasks are not used but only service tasks, reducing the workload for the IT department, saving time and obviously money.
+
+
