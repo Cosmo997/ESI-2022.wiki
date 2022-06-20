@@ -13,11 +13,15 @@
 > 3. Closes the Ticket.
 > 4. Notify credentials to the Dept. Mgr.
 
-## <ins> End of supplier relationships </ins>
-
-_This flow is actually not implemented in the enterprise. Simply the supplier will not have any new orders in the Supplier Self Service System._
+## BPMN Model
 
 ![Screenshot 2022-06-19 at 11 18 45](https://user-images.githubusercontent.com/50413337/174474141-419a67dc-0a55-414e-9c9f-97f453f0fb32.png)
+
+## Description
+
+In this diagram we used two black boxes to represent the help desk system and the new collaborator while we have represented the Administration Dept and the IT Dept across two pools.
+
+The first process to start is the Administration Dept one, where
 
 ## Worker
 
@@ -29,3 +33,7 @@ _This flow is actually not implemented in the enterprise. Simply the supplier wi
 ![Screenshot 2022-06-19 at 11 19 38](https://user-images.githubusercontent.com/50413337/174474173-af40c6b5-4974-4df0-bef5-f18512e73638.png)
 
 In this improvement we changed all the user tasks in the IT dept with service tasks, reducing the time that the department have to spent doing this activity. We also removed an useless message from the IT to the administration dept since the Help Desk System notifies the ticket owner when the ticket is closed.
+
+## <ins> End of supplier relationships </ins>
+
+_This flow is actually not implemented in the enterprise. Simply the supplier will not have any new orders in the Supplier Self Service System._
