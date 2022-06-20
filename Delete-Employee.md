@@ -15,3 +15,4 @@
 
 ![Screenshot 2022-06-19 at 11 02 08](https://user-images.githubusercontent.com/50413337/174473574-47dd0bcb-8754-4796-89f1-8f06a2e7c6e3.png)
 
+In this improvement we added the Help Desk System in the process to have a better communication between parts, we excluded all the user tasks in the IT Dept changing them in service tasks. We also exclude the Administration Dept that can be notified eventually throw the Help Desk System when the ticket is closed.
