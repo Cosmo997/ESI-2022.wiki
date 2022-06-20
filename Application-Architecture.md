@@ -1,9 +1,3 @@
-Application Architecture
-
-1. Workers
-  1.1 Main
-  1.2 External Tasks Implementation
-
 ![Project Architecture](https://user-images.githubusercontent.com/50413337/174571388-9eda411e-a4c3-483b-ab42-212c6df38793.jpg)
 
 
