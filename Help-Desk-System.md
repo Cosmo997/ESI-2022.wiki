@@ -10,6 +10,7 @@ For this reason, we decided to implement and load a single model called _HelpDes
 
 2. ## BPMN Model
 
+![model](https://user-images.githubusercontent.com/50413337/174474373-ee91bff2-79e2-4083-913f-487813daf58a.png)
 
 The process of the HelpDeskSystem was realised by including a **Messsage Start Event** as a start event, which can be called by the processes that need it.
 Internally, the process performs a number of operations including:
@@ -20,7 +21,23 @@ Internally, the process performs a number of operations including:
 4. Update Ticket: Service Task triggered after the ticket has been closed, takes care of updating the ticket status from **Created** to **Closed** within the Tickets DB.
 5. Notify Ticket Owner: Each ticket object possesses certain information, including a creation date, a status and a creator. When this task is reached, it is notified that the process has been successfully executed and with it that the ticket has been closed.
 
+3. ## Worker Implementation
 
-Translated with www.DeepL.com/Translator (free version)
+![help_desk](https://user-images.githubusercontent.com/45004856/174505204-b0b7b745-205e-4452-92d8-89d264b7d41d.png)
 
+The Help Desk Worker Implementation is an async function called _helpDeskStart_ that is called inside others workers who need it in they own process.
+The function takes two string as arguments called respectively: messageTo and messageOwner, which stands for who the message will be notified to the IT Department and who will be notified when the ticket will be closed.
+
+With this two arguments, the HelpDesk can build its IExternalTask like **NotifyTicketITExternalTask** and **NotifyTicketOwnerExternalTask** and start the subscription to the relative topics.
+
+4. ## Example Usage
+
+Inside the NewCollaboration Process we use the HelpDeskSystem to enable the communication between respectively department and we define the helpDeskStart like:
+
+```typescript
+  helpDeskStart({
+    messageTo: "notify-ticket-it-message-new-collaborator",
+    messageOwner: "notify-ticket-owner-message-new-collaborator",
+  });
+```
 
