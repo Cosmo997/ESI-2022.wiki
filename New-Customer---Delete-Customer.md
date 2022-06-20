@@ -11,7 +11,7 @@
 > 3. Closes the Ticket.
 > 4. Notify credentials to the Dept. Mgr. and to the customer representative.
 
-## <ins> End of Customer relationships </ins>
+### <ins> End of Customer relationships </ins>
 
 _This flow is actually not implemented in the company. Simply the customer representative account will expire after the “maximum date” specified by the requesting Department Mgr._
 
