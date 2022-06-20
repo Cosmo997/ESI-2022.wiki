@@ -14,3 +14,4 @@
 
 ![Screenshot 2022-06-19 at 10 56 53](https://user-images.githubusercontent.com/50413337/174473398-ccee3cec-a7b5-4404-ba7f-d2307c3938d5.png)
 
+Like other improvements we convert the IT Dept user task in service task and we moved the confirmation from a message to the ticket body, in this way we saved resources and time and the HR dept has the result of the operation.
