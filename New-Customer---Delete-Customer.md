@@ -18,8 +18,12 @@ _This flow is actually not implemented in the company. Simply the customer repre
 
 ![Screenshot 2022-06-19 at 11 08 44](https://user-images.githubusercontent.com/50413337/174473825-3e9785f6-b522-48cf-bc24-84d186bad7ad.png)
 
-## Improvements
+## Worker
 
+![newCustomer](https://user-images.githubusercontent.com/50413337/174570493-ddea7456-4f17-40a3-b5a1-8e93043f9804.png)
+
+
+## Improvements
 
 ![Screenshot 2022-06-19 at 11 10 07](https://user-images.githubusercontent.com/50413337/174473874-c2e63d0d-9a72-4038-a16e-5c6c6d08b2c4.png)
 
