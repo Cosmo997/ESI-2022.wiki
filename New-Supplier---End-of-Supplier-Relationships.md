@@ -1,4 +1,4 @@
-## <ins> New supplier creation </ins>
+## Specification
 
 **Dept. Mgrs (Usually Purchase Dept. Mgr)**
 
