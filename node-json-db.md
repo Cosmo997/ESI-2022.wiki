@@ -30,9 +30,9 @@ export { hrSystemDB, ticketDB };
 
 2. ### DbPath.ts
 
-Per poter accedere ad un determinato valore all'interno del documento JSON, il pacchetto permette di specificare la path e l'indice dell'elemento da visualizzare, in modo da non dover necessariamente prendere tutto il contenuto del file e iterare al suo interno fino a quando non viene trovato l'elemento desiderato.
+In order to access a given value within the JSON document, the package allows you to specify the path and index of the element to be fetched, so that you do not necessarily have to take the entire collections of the file and iterate through it until the desired element is found.
 
-Per semplificare l'implementazione abbiamo definito in un file chiamato DpPath una funzione che prende come argomento la collection dalla quale cercare il valore e l'indice associato.
+To simplify the implementation, we have defined a function in a file called DpPath that takes as an argument the collection from which to search for the value and the associated index.
 
 ```typescript
 export function collectionPath(collectionName: string, index: number): string {
@@ -42,8 +42,8 @@ export function collectionPath(collectionName: string, index: number): string {
 
 3. ### GenericDbService.ts
 
-The main service class to operate with the JSON DB files é rappresentato dalla classe GenericDbService che espone metodo generici per effettuare operazioni all'interno dei file json, le operazioni accettano qualsiasi tipo di dato che implementi l'interfaccia **DbElement** ed espone come valore di ritorno il valore passato tra i generici.
-Nel costruttore della classe vengono passati come argomenti la _repository_ dove effettuare le operazioni e lo _schema_ che definisce la path iniziale dove aggiungere o rimuovere il valore.
+The main service class to operate with the JSON DB files is represented by the **GenericDbService** class that exposes generic methods to perform operations within the json files, the operations accept any type of data that implements the **DbElement** interface and exposes it as return value.
+The constructor of the class takse as arguments the _repository_ where to perform the operations and the _schema_ which defines the initial path where to add or remove the value.
 
 ```typescript
   repo: JsonDB;
@@ -54,7 +54,7 @@ Nel costruttore della classe vengono passati come argomenti la _repository_ dove
   }
 ```
 
-Le funzionalitá esposte sono:
+The function exposed are: 
 
 1. getAll
 2. getById
