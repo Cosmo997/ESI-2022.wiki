@@ -9,7 +9,13 @@
 
 > 1. Deactivates the user in each of the systems involved.
 
+## BPMN Model
+
 ![Screenshot 2022-06-19 at 11 00 16](https://user-images.githubusercontent.com/50413337/174473552-ef3ef82f-3c60-40f8-9fd3-cad4b771b591.png)
+
+## Description
+
+
 
 ## Worker
 
