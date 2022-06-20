@@ -17,3 +17,6 @@ This ease of use makes generated task forms ideal for fast **prototyping**, you 
 Embedded task forms are **HTML** and **JavaScript** forms that are displayed directly within Tasklist. An embedded task form is simply an HTML file that you embed in your Camunda project, and it gives you much more flexibility regarding what your form looks like and the types of fields it supports.
 
 Building an embedded task form is relatively hands-on and labor-intensive for a user, especially when compared to generated task forms.
+
+![Screenshot 2022-06-20 at 17 43 09](https://user-images.githubusercontent.com/45004856/174637882-031de2b4-e3dd-4641-ab29-f6b8e4548368.png)
+
