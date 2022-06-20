@@ -18,6 +18,8 @@ The Web and Desktop Modeler both offer the same core BPMN 2.0 Modeling experienc
 
 ### Web Applications
 
+
+
 ### Purpose of Camunda Platform
 
 ### REST API
