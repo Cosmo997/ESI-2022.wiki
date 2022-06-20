@@ -17,7 +17,7 @@
 
 ### Camunda Platform 7
 > * [Camunda Platform API](https://github.com/Cosmo997/ESI-2022/wiki/Camunda-Platform-API)
-> * [BPMN Models]()
+> * [BPMN Models](https://github.com/Cosmo997/ESI-2022/wiki/BPMN-Modelling)
 > * [Camunda Forms](https://github.com/Cosmo997/ESI-2022/wiki/Camunda-Forms-and-HTML-Forms)
 
 # Project Implementation
