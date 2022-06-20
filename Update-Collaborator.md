@@ -1,4 +1,4 @@
-## <ins> External collaborator End Date Extension or "reactivation" </ins>
+## Specification
 
 This happens when the Dept Mgrs estimated end of collaboration date is reached and the collaborator still needs access to the system (End Date Extension) or if an existing External Collaborator starts a new collaboration.
 
