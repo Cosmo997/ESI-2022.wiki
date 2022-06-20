@@ -21,7 +21,11 @@
 
 In this diagram we used two black boxes to represent the help desk system and the new collaborator while we have represented the Administration Dept and the IT Dept across two pools.
 
-The first process to start is the Administration Dept one, where
+The first process to start is the Administration Dept one, where the **Collect Supplier Information** _User Task_ ask to insert the relevant information about the new supplier used in the next task to create e new instance of Supplier and save it in the ERP System DB.
+
+After that the Open Ticket task is called, the HelpDeskSystem receive the message, notify the IT Debt about it and await to the close ticket with the **correlation message**.
+
+When the IT Department receive the notification from the HelpDesk, the user task Create an Entry for supplier company show the information present in the Process Variables and next, which roles the new supplier will have. Then, the close ticket task is called and the new credential generated are sent to the Administrator, who is await the credential to send it to the Supplier (Company).
 
 ## Worker
 
