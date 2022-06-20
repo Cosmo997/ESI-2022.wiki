@@ -19,6 +19,11 @@ _This flow is actually not implemented in the enterprise. Simply the supplier wi
 
 ![Screenshot 2022-06-19 at 11 18 45](https://user-images.githubusercontent.com/50413337/174474141-419a67dc-0a55-414e-9c9f-97f453f0fb32.png)
 
+## Worker
+
+![NewSupplier](https://user-images.githubusercontent.com/50413337/174570679-b8a0143e-d87e-476b-bc34-79010ec5f4ff.png)
+
+
 ## Improvements
 
 ![Screenshot 2022-06-19 at 11 19 38](https://user-images.githubusercontent.com/50413337/174474173-af40c6b5-4974-4df0-bef5-f18512e73638.png)
