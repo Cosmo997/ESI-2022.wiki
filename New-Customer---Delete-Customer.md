@@ -1,5 +1,3 @@
-## <ins> New customer creation </ins>
-
 **Dept. Mgrs**
 
 > 1. Opens a ticket on the IT's Help Desk system asking to enable some customer representative (person, not company) to access relevant applications, and the maximum date the systems will be available to the customer.
