@@ -4,6 +4,8 @@ Application Architecture
   1.1 Main
   1.2 External Tasks Implementation
 
+![Project Architecture](https://user-images.githubusercontent.com/50413337/174561383-0092302a-0b1a-4e71-a618-08a1cda45a43.jpg)
+
 ## Integration of External Task Client Library
 
 As seen in [External Task Client JS](LINK) section, the said library allows us, through API subscriptions, to implement some external tasks of the defined models in Camunda Platform.
@@ -13,6 +15,7 @@ As seen in [External Task Client JS](LINK) section, the said library allows us, 
 Design application architecture means also following principles of **maintenability**, **reusability** and **organization** of the project.
 
 ---
+
 
 ### Subscription Manager
 
