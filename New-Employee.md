@@ -16,6 +16,10 @@
 
 ![Screenshot 2022-06-18 at 17 09 21](https://user-images.githubusercontent.com/50413337/174444629-d715a436-e9bb-430d-8ba5-303ae3388942.png)
 
+## <ins> Worker </ins>
+
+![newEmployee](https://user-images.githubusercontent.com/50413337/174569820-b82af318-2dc4-4fa1-8660-6eb439dddc19.png)
+
 ## Improvements
 ![Screenshot 2022-06-18 at 17 06 59](https://user-images.githubusercontent.com/50413337/174444492-8b96f114-59e4-437e-984f-5dcfc5098f8e.png)
 
